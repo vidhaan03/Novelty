@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import ast; import glob; errors = []; [errors.append\\(f\\) for f in glob.glob\\(''**/*.py'', recursive=True\\) if f != '''' and not \\(lambda f: \\(ast.parse\\(open\\(f\\).read\\(\\)\\), True\\)[-1]\\)\\(f\\)]; print\\(''All Python files parse OK'' if not errors else errors\\)\")",
+      "Bash(python3:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
